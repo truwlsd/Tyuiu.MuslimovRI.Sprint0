@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.MuslimovRI.Sprint0.Task0.V0/Tyuiu.MuslimovRI.Sprint0.Task0.V0.vcxproj" />
+  </Folder>
+</Solution>
