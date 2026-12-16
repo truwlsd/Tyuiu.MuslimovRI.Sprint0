@@ -9,4 +9,9 @@
   <Folder Name="/Task1/">
     <Project Path="Tyuiu.MuslimovRI.Sprint0.Task1.V0/Tyuiu.MuslimovRI.Sprint0.Task1.V0.vcxproj" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.MuslimovRI.Sprint0.Task2.V0.Lib/Tyuiu.MuslimovRI.Sprint0.Task2.V0.Lib.vcxproj" />
+    <Project Path="Tyuiu.MuslimovRI.Sprint0.Task2.V0.Test/Tyuiu.MuslimovRI.Sprint0.Task2.V0.Test.vcxproj" />
+    <Project Path="Tyuiu.MuslimovRI.Sprint0.Task2.V0/Tyuiu.MuslimovRI.Sprint0.Task2.V0.vcxproj" />
+  </Folder>
 </Solution>
