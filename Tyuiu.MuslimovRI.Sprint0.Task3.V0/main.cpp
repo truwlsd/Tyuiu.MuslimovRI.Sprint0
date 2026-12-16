@@ -7,3 +7,4 @@ int main()
     std::cout << CalculateSum(5, 7) << std::endl;
     return 0;
 }
+
