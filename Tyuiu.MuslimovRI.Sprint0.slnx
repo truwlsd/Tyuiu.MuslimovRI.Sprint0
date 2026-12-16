@@ -19,4 +19,7 @@
     <Project Path="Tyuiu.MuslimovRI.Sprint0.Task3.V0.Test/Tyuiu.MuslimovRI.Sprint0.Task3.V0.Test.vcxproj" />
     <Project Path="Tyuiu.MuslimovRI.Sprint0.Task3.V0/Tyuiu.MuslimovRI.Sprint0.Task3.V0.vcxproj" />
   </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.MuslimovRI.Sprint0.Task4.V0/Tyuiu.MuslimovRI.Sprint0.Task4.V0.vcxproj" />
+  </Folder>
 </Solution>
